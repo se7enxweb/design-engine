@@ -5,7 +5,7 @@
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-design-engine": "*",
-        "ibexa/design-engine": "*"
+        "ibexa/design-engine": "^6.0"
     },
     "authors": [
         {
