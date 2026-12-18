@@ -1,10 +1,11 @@
 {
-    "name": "ibexa/design-engine",
+    "name": "se7enxweb/design-engine",
     "description": "Design fallback mechanism for Ibexa",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "replace": {
-        "ezsystems/ezplatform-design-engine": "*"
+        "ezsystems/ezplatform-design-engine": "*",
+        "ibexa/design-engine": "*"
     },
     "authors": [
         {
@@ -17,7 +18,7 @@
         }
     ],
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ibexa/core": "~6.0.x-dev",
         "symfony/asset": "^8.1",
         "symfony/config": "^8.1",
