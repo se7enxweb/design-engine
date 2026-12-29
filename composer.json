@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/design-engine",
     "description": "Design fallback mechanism for Ibexa",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-design-engine": "*",
@@ -19,7 +19,7 @@
     ],
     "require": {
         "php": ">=8.4",
-        "ibexa/core": "~6.0.x-dev",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2",
         "symfony/asset": "^8.1",
         "symfony/config": "^8.1",
         "symfony/dependency-injection": "^8.1",
@@ -30,16 +30,16 @@
         "twig/twig": "^3.0"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~6.0.x-dev",
-        "ibexa/doctrine-schema": "~6.0.x-dev",
-        "ibexa/phpstan": "~6.0.x-dev",
-        "ibexa/rector": "~6.0.x-dev",
         "mikey179/vfsstream": "^1.6",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
+        "phpstan/phpstan-strict-rules": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
-        "phpunit/phpunit": "^11.5"
+        "phpunit/phpunit": "^11.5",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-migrations": "^6.0.0.1",
+        "se7enxweb/doctrine-schema": "^6.0.0.1",
+        "se7enxweb/rector": "^6.0.0.1"
     },
     "autoload": {
         "psr-4": {
