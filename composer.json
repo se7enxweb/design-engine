@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/design-engine",
     "description": "Design fallback mechanism for Ibexa",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "type": "ibexa-bundle",
     "replace": {
         "ezsystems/ezplatform-design-engine": "*",
